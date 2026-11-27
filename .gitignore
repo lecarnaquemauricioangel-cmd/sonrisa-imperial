@@ -1,0 +1,10 @@
+data/
+*.csv
+.DS_Store
+Thumbs.db
+
+.vercel
+.env*
+
+.claude/
+node_modules/
